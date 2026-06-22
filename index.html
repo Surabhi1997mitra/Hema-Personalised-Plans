@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="theme-color" content="#1a1a1a">
-<title>Hema — Week 1 Plan</title>
+<title>Hema — Week 3 Plan</title>
 <style>
 :root {
   --serif: 'Georgia', 'Times New Roman', serif;
@@ -18,6 +18,7 @@
   --info: #1d56c4; --info-soft: #eef3fd;
   --nav: 60px;
   --purple: #7c3aed; --purple-soft: #f3f0ff;
+  --green: #16a34a; --green-soft: #f0fdf4;
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;background:var(--paper)}
@@ -48,7 +49,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .card{background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:12px}
 .card.hi{border-color:var(--accent);border-width:2px}
 .card.hi-teal{border-color:var(--teal);border-width:2px}
-.card.hi-purple{border-color:var(--purple);border-width:2px}
+.card.hi-green{border-color:var(--green);border-width:2px}
 .ch{padding:13px 15px;background:var(--warm);border-bottom:1px solid var(--border)}
 .ch.acc{background:var(--accent-soft)}
 .ch.teal{background:var(--teal-soft)}
@@ -56,6 +57,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .ch.amber{background:var(--amber-soft)}
 .ch.dark{background:#1a1a1a}
 .ch.purple{background:var(--purple-soft)}
+.ch.green{background:var(--green-soft)}
 .ct{font-weight:500;font-size:14px;line-height:1.4}
 .ch.acc .ct{color:var(--accent)}
 .ch.teal .ct{color:var(--teal)}
@@ -63,6 +65,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .ch.amber .ct{color:var(--amber)}
 .ch.dark .ct{color:#fff}
 .ch.purple .ct{color:var(--purple)}
+.ch.green .ct{color:var(--green)}
 .cm{font-size:11px;color:var(--ink-soft);margin-top:3px}
 .ch.dark .cm{color:rgba(255,255,255,0.4)}
 .cb{padding:13px 15px;font-size:13.5px;color:var(--ink-mid);line-height:1.8}
@@ -73,6 +76,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .al.ok{background:var(--teal-soft);border-left:3px solid var(--teal);color:#0d3d30}
 .al.i{background:var(--info-soft);border-left:3px solid var(--info);color:#1a3a8a}
 .al.p{background:var(--purple-soft);border-left:3px solid var(--purple);color:#4c1d95}
+.al.g{background:var(--green-soft);border-left:3px solid var(--green);color:#14532d}
 .al b,.al strong{font-weight:600}
 
 .nt{border-radius:8px;padding:9px 11px;margin-top:10px;font-size:12.5px;line-height:1.65}
@@ -81,6 +85,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .nt.ok{background:var(--teal-soft);color:#0d3d30}
 .nt.i{background:var(--info-soft);color:#1a3a8a}
 .nt.p{background:var(--purple-soft);color:#4c1d95}
+.nt.g{background:var(--green-soft);color:#14532d}
 
 .bx{display:inline-block;font-size:9.5px;font-weight:600;padding:2px 7px;border-radius:20px;margin-left:4px;vertical-align:middle}
 .bx.d{background:var(--accent);color:#fff}
@@ -88,6 +93,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .bx.i{background:var(--info);color:#fff}
 .bx.w{background:var(--amber);color:#fff}
 .bx.p{background:var(--purple);color:#fff}
+.bx.g{background:var(--green);color:#fff}
 .bx.new{background:#1a1a1a;color:#fff}
 
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:14px}
@@ -100,7 +106,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .st.acc{background:var(--accent-soft)}.st.acc .stv{color:var(--accent)}
 .st.tl{background:var(--teal-soft)}.st.tl .stv{color:var(--teal)}
 .st.wn{background:var(--amber-soft)}.st.wn .stv{color:var(--amber)}
-.st.in{background:var(--info-soft)}.st.in .stv{color:var(--info)}
+.st.gn{background:var(--green-soft)}.st.gn .stv{color:var(--green)}
 
 .tr{border-bottom:1px solid var(--border);padding:13px 15px}
 .tr:last-child{border-bottom:none}
@@ -116,7 +122,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .invest-item{background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px 15px;margin-bottom:10px;display:flex;gap:13px;align-items:flex-start}
 .invest-icon{font-size:26px;flex-shrink:0;margin-top:2px}
 .invest-name{font-weight:600;font-size:14px;color:var(--ink);margin-bottom:3px}
-.invest-desc{font-size:12.5px;color:var(--ink-mid);line-height:1.6;margin-bottom:6px}
+.invest-desc{font-size:12.5px;color:var(--ink-mid);line-height:1.6}
 
 .div{height:1px;background:var(--border);margin:22px 0}
 .slbl{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}
@@ -166,32 +172,35 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 .upd-val{font-weight:600;font-size:13px;color:var(--ink)}
 .upd-val.goal{color:var(--teal)}
 .upd-val.warn{color:var(--amber)}
+.upd-val.achieved{color:var(--green)}
 
 .week-badge{display:inline-block;background:#1a1a1a;color:#6BAF85;font-size:11px;font-weight:600;padding:4px 12px;border-radius:20px;margin-bottom:14px;letter-spacing:0.06em}
 
-/* MICRO GRID */
 .micro-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
 .micro-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:13px 14px}
 .micro-icon{font-size:22px;margin-bottom:6px}
 .micro-name{font-weight:600;font-size:13px;color:var(--ink);margin-bottom:3px}
 .micro-why{font-size:12px;color:var(--ink-soft);line-height:1.6}
 .micro-source{font-size:11px;color:var(--teal);margin-top:4px;font-weight:500}
+
+/* ACHIEVEMENT BADGE */
+.achieved-badge{display:inline-flex;align-items:center;gap:6px;background:var(--green-soft);border:1px solid var(--green);color:var(--green);font-size:11px;font-weight:600;padding:4px 12px;border-radius:20px;margin-left:6px;vertical-align:middle}
 </style>
 </head>
 <body>
 
 <!-- COVER -->
 <div id="cover">
-  <div class="cover-eyebrow">Postpartum Fat Loss — Week 1</div>
+  <div class="cover-eyebrow">Postpartum Fat Loss — Week 3 · Dumbbells Begin</div>
   <div class="cover-name">Hema<br><em>Yadav</em></div>
-  <div class="cover-sub">Home workouts, real food, and a plan that fits around a 2-year-old.</div>
+  <div class="cover-sub">Progressing well. New meals, dumbbells in, and momentum building.</div>
   <div class="cover-pills">
-    <span class="cpill">160 cm · 81 kg</span>
-    <span class="cpill">Target: 75–76 kg (3 months)</span>
+    <span class="cpill">160 cm · 80 kg ↓</span>
+    <span class="cpill">Target: 75–76 kg</span>
     <span class="cpill">1,500 kcal</span>
     <span class="cpill">90g Protein</span>
     <span class="cpill">🌱 Pure Vegetarian</span>
-    <span class="cpill">4× Home · Week 1</span>
+    <span class="cpill">4× Home · Dumbbells from Week 3</span>
   </div>
   <div class="cover-coach">Your Coach</div>
   <div class="cover-role">Postpartum · Fat Loss · Strength · June 2026</div>
@@ -199,30 +208,28 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 
 <!-- UPDATE BANNER -->
 <div class="upd-bar">
-  <div class="upd-item"><div class="upd-label">Current Weight</div><div class="upd-val">81 kg</div></div>
-  <div class="upd-item"><div class="upd-label">3-Month Goal</div><div class="upd-val goal">75–76 kg ✓</div></div>
+  <div class="upd-item"><div class="upd-label">Start Weight</div><div class="upd-val">81 kg</div></div>
+  <div class="upd-item"><div class="upd-label">Current</div><div class="upd-val achieved">80 kg ↓ ✓</div></div>
+  <div class="upd-item"><div class="upd-label">3-Month Goal</div><div class="upd-val goal">75–76 kg</div></div>
   <div class="upd-item"><div class="upd-label">Calories</div><div class="upd-val">1,500 kcal</div></div>
-  <div class="upd-item"><div class="upd-label">Protein</div><div class="upd-val">90g</div></div>
-  <div class="upd-item"><div class="upd-label">Phase</div><div class="upd-val warn">Week 1 · BW Only</div></div>
+  <div class="upd-item"><div class="upd-label">Phase</div><div class="upd-val warn">Week 3 · Dumbbells</div></div>
 </div>
 
 <!-- ═══════════════════ OVERVIEW ═══════════════════ -->
 <div id="overview" class="sec-anchor"></div>
 <div class="ph">
   <div class="ph-eye">Overview</div>
-  <div class="ph-title">Your starting point<br>and what we're doing.</div>
+  <div class="ph-title">Great start.<br>Here's what's changing.</div>
 </div>
 <div class="cx">
 
-  <div class="al p"><strong>🌸 Postpartum — 2 years post C-section</strong><br>Doctor clearance confirmed. No complications. Week 1 is intentionally gentle — we're rebuilding the foundation before adding any load. Core work this week is deep stabilisation only. No crunches or sit-ups.</div>
+  <div class="al g"><strong>🎉 1 kg down — well done!</strong><br>81 kg → 80 kg. The foundation is working. Workouts are consistent, meals are on track. From Week 3 we add dumbbells to the training, and a few more meal options to keep things interesting.</div>
 
-  <div class="al w"><strong>⚠️ Realistic expectation — 3 months</strong><br>Target is 5–6 kg in 3 months: around 75–76 kg. Real, sustainable fat loss — not crash weight. The body you build this week carries the next 6 months.</div>
-
-  <div class="al ok"><strong>✓ No medical conditions · Doctor cleared · C-section 2 yrs ago</strong><br>All green. We go steady, progressive, and smart.</div>
+  <div class="al p"><strong>🌸 Postpartum — 2 years post C-section</strong><br>Core work continues to be progressive and postpartum-safe. Dumbbells are added to upper and lower body exercises this week. Core finishers remain controlled and pressure-safe.</div>
 
   <div class="div"></div>
 
-  <div class="slbl">Your numbers</div>
+  <div class="slbl">Your numbers — unchanged</div>
   <div class="stats four">
     <div class="st acc"><div class="stl">Calories</div><div class="stv">1,500</div><div class="stu">kcal/day</div></div>
     <div class="st tl"><div class="stl">Protein</div><div class="stv">90g</div><div class="stu">daily target</div></div>
@@ -246,123 +253,74 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 
   <div class="div"></div>
 
-  <div class="slbl">Week 1 ground rules</div>
-  <div class="stit">5 things that matter<br>most this week.</div>
-
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">1 — Protein is the non-negotiable</div></div>
-    <div class="cb">Hit 90g protein every single day. On a pure vegetarian diet this takes intention — it won't happen automatically. Paneer, soya, dal, protein powder, and tofu are your 5 main sources. At least 3 of these should appear every day.
-      <div class="nt ok">Combining sources works better than relying on one. Dal at lunch + paneer at dinner + 1 scoop whey = most of your target covered.</div>
-    </div>
-  </div>
-
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">2 — Water: minimum 2.5L daily</div></div>
-    <div class="cb">Currently at 1–2L. This needs to go up immediately. Water reduces hunger, supports metabolism, and fights fatigue from broken sleep. Fill a 1L bottle in the morning — make it empty by lunch, refill, empty by evening.
-    </div>
-  </div>
-
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">3 — No skipping meals, especially breakfast</div></div>
-    <div class="cb">Skipping breakfast on a postpartum body with broken sleep raises cortisol and makes fat loss harder. 3 structured meals + 1 post-workout snack is the base pattern. Keep it consistent.
-    </div>
-  </div>
-
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">4 — Sleep is part of the plan</div></div>
-    <div class="cb">Less than 5 hours is a fat loss blocker. Poor sleep raises ghrelin (hunger hormone) and cortisol, directly promoting belly fat storage. Protect every hour of sleep you can — ask for support with one early morning where possible.
-      <div class="nt d">No screens 30 min before bed if possible. Even 30 extra minutes of sleep per night matters meaningfully over weeks.</div>
-    </div>
-  </div>
-
-  <div class="card hi">
-    <div class="ch acc"><div class="ct">5 — Week 1 is about showing up, not crushing it</div></div>
-    <div class="cb">The goal this week is not soreness or exhaustion. It's 4 workouts completed, meals tracked, and the habit started. Do not skip to push harder. The intensity comes in Week 3.
-    </div>
-  </div>
-
-  <div class="div"></div>
-
-  <!-- PROTEIN SUPPLEMENT -->
   <div class="slbl">Protein supplement · recommended</div>
-  <div class="stit">Bridging the gap<br>between food and target.</div>
 
   <div class="invest-item">
     <div class="invest-icon">💪</div>
     <div class="invest-body">
       <div class="invest-name">MuscleBlaze Biozyme Whey <span class="bx ok">First Choice</span></div>
-      <div class="invest-desc">Enhanced absorption formula — one of the best-value whey proteins in India. ~24g protein per scoop, light on the stomach, vegetarian-friendly. Mix with water or milk. 1 scoop post-workout or as an evening snack.
-        <div class="nt ok" style="margin-top:8px">~₹1,200–1,400 for 1 kg. Covers ~25g of your 90g daily target in one go. Without this, hitting 90g on a pure veg diet every day is very difficult.</div>
-      </div>
+      <div class="invest-desc">~24g protein per scoop. Light on the stomach, vegetarian-friendly. 1 scoop post-workout or as evening snack. ~₹1,200–1,400 for 1 kg.</div>
     </div>
   </div>
-
   <div class="invest-item">
     <div class="invest-icon">🥤</div>
     <div class="invest-body">
       <div class="invest-name">NAKPRO Impact Whey <span class="bx w">Budget Option</span></div>
-      <div class="invest-desc">24g protein, ~166 kcal per 45g scoop. Very affordable, widely available, vegetarian-friendly. Same usage — 1 scoop post-workout or as evening snack.</div>
+      <div class="invest-desc">24g protein per scoop. Very affordable, vegetarian-friendly. Same usage — 1 scoop post-workout or evening.</div>
     </div>
   </div>
 
   <div class="div"></div>
 
-  <!-- MICRONUTRIENTS -->
   <div class="slbl">Micronutrients · postpartum essentials</div>
-  <div class="stit">What your body needs<br>beyond just calories.</div>
-
-  <div class="al i"><strong>Postpartum bodies are often depleted</strong> — iron, calcium, vitamin D, B12, and omega-3 are the most commonly low after pregnancy and breastfeeding. The foods below address each of these through diet first.</div>
-
   <div class="micro-grid">
     <div class="micro-card">
       <div class="micro-icon">🩸</div>
       <div class="micro-name">Iron</div>
-      <div class="micro-why">Energy, fatigue, recovery. Postpartum depletion is common.</div>
-      <div class="micro-source">Masoor dal · Rajma · Palak · Methi · Ragi roti · Pumpkin seeds</div>
+      <div class="micro-why">Energy, fatigue, recovery.</div>
+      <div class="micro-source">Masoor dal · Rajma · Palak · Ragi · Pumpkin seeds</div>
     </div>
     <div class="micro-card">
       <div class="micro-icon">🦴</div>
       <div class="micro-name">Calcium</div>
-      <div class="micro-why">Bone strength, muscle function. Critical during and after breastfeeding.</div>
-      <div class="micro-source">Paneer · Curd · Ragi · Til (sesame) · Tofu</div>
+      <div class="micro-why">Bone strength, muscle function.</div>
+      <div class="micro-source">Paneer · Curd · Ragi · Til · Tofu</div>
     </div>
     <div class="micro-card">
       <div class="micro-icon">☀️</div>
       <div class="micro-name">Vitamin D</div>
-      <div class="micro-why">Bone health, immunity, mood. Most Indians are deficient.</div>
-      <div class="micro-source">10–15 min morning sunlight daily · Fortified milk</div>
+      <div class="micro-why">Immunity, mood, bone health.</div>
+      <div class="micro-source">10–15 min morning sunlight daily</div>
     </div>
     <div class="micro-card">
       <div class="micro-icon">🧠</div>
       <div class="micro-name">B12</div>
-      <div class="micro-why">Energy, nervous system. Pure vegetarians often deficient.</div>
-      <div class="micro-source">Curd · Paneer · Fortified milk · Consider B12 supplement</div>
+      <div class="micro-why">Energy, nervous system. Veg diets often low.</div>
+      <div class="micro-source">Curd · Paneer · Fortified milk · B12 supplement</div>
     </div>
     <div class="micro-card">
       <div class="micro-icon">🫀</div>
       <div class="micro-name">Omega-3</div>
-      <div class="micro-why">Reduces inflammation, supports brain and hormonal health.</div>
-      <div class="micro-source">Walnuts (4–5 daily) · Flaxseeds · Chia seeds · Methi</div>
+      <div class="micro-why">Inflammation, hormones, brain.</div>
+      <div class="micro-source">Walnuts · Flaxseeds · Chia seeds</div>
     </div>
     <div class="micro-card">
       <div class="micro-icon">🍋</div>
       <div class="micro-name">Vitamin C</div>
-      <div class="micro-why">Iron absorption booster. Doubles iron uptake from plant sources.</div>
-      <div class="micro-source">Lemon on dal daily · Guava · Amla · Capsicum</div>
+      <div class="micro-why">Doubles iron absorption from plants.</div>
+      <div class="micro-source">Lemon on dal · Guava · Amla · Capsicum</div>
     </div>
   </div>
 
   <div class="card hi-teal">
     <div class="ch teal"><div class="ct">Good fats — include every day</div></div>
     <div class="cb">
-      Healthy fats are not the enemy — they support hormones, brain health, and fat-soluble vitamin absorption. The goal is quality, not elimination.<br><br>
-      · <strong>Walnuts</strong> — 4–5 halves daily · Best plant omega-3 source<br>
-      · <strong>Flaxseeds / chia seeds</strong> — 1 tsp in roti dough or with water · omega-3 + fibre<br>
-      · <strong>Til (sesame)</strong> — sprinkle on sabzi or roti · calcium + healthy fat<br>
-      · <strong>Ghee</strong> — ½ tsp on roti (1× per day max) · fat-soluble vitamin absorption<br>
-      · <strong>Pumpkin seeds or sunflower seeds</strong> — small handful as snack · iron + zinc + omega<br>
-      · <strong>Cooking oil</strong> — mustard or cold-pressed groundnut · max 2–3 tsp total per day
-      <div class="nt ok">The fat target is 45g/day. Paneer + seeds + a small amount of ghee/oil covers this naturally. No need to add extra.</div>
+      · Walnuts — 4–5 halves daily · Best plant omega-3<br>
+      · Flaxseeds / chia seeds — 1 tsp in roti dough or with water<br>
+      · Til (sesame) — sprinkle on sabzi, quinoa bowl, or roti<br>
+      · Ghee — ½ tsp on roti (1× per day max)<br>
+      · Pumpkin or sunflower seeds — small handful as snack<br>
+      · Cooking oil — mustard or cold-pressed groundnut · max 2–3 tsp total per day
     </div>
   </div>
 
@@ -372,7 +330,7 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 <div id="diet" class="sec-anchor"></div>
 <div class="ph">
   <div class="ph-eye">Nutrition</div>
-  <div class="ph-title">Your daily meal plan.<br>Pure vegetarian. Home-cooked.</div>
+  <div class="ph-title">Updated meal plan.<br>More variety, same targets.</div>
 </div>
 <div class="cx">
 
@@ -383,25 +341,25 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 
   <!-- ── WORKOUT DAY ── -->
   <div class="diet-variant active" id="diet-train">
-    <div class="al i"><strong>Workout day total: ~1,500 kcal · P 90g · C 170g · F 45g.</strong> Slightly higher carbs to fuel the session and support recovery. Pre-workout snack is mandatory.</div>
+    <div class="al i"><strong>Workout day total: ~1,500 kcal · P 90g · C 170g · F 45g.</strong> Pre and post-workout meals are mandatory on training days.</div>
 
     <!-- BREAKFAST -->
     <div class="card">
-      <div class="ch acc"><div class="ct">Breakfast</div><div class="cm">~380 kcal · P 22–26g · Within 45 min of waking</div></div>
+      <div class="ch acc"><div class="ct">Breakfast</div><div class="cm">~380 kcal · P 22–28g · Within 45 min of waking</div></div>
       <div class="cb">
-        <strong>Option A — Moong dal chilla (preferred) <span class="bx ok">High protein</span></strong><br>
-        · 2 moong dal chillas — batter made from soaked moong dal, green chilli, ginger<br>
-        · ½ tsp oil (brushed on pan)<br>
-        · 1 small bowl curd on the side (optional)<br>
-        · 1 small fruit — apple or guava<br><br>
-        <strong>Option B — Paneer bhurji</strong><br>
-        · 80g paneer crumbled with onion, tomato, capsicum, spices<br>
-        · ½ tsp oil<br>
-        · 2 rotis (wheat or multigrain)<br><br>
-        <strong>Option C — Besan chilla</strong><br>
+        <strong>Option A — Moong dal chilla <span class="bx ok">+ protein side</span></strong><br>
+        · 2 moong dal chillas (batter: soaked moong dal, green chilli, ginger)<br>
+        · ½ tsp oil brushed on pan<br>
+        · Protein side — choose one: 60g paneer bhurji · 80g tofu scramble · small bowl soya chunks · OR shake (½ scoop whey with water)<br><br>
+        <strong>Option B — Sooji uttapam <span class="bx ok">+ protein side</span></strong><br>
+        · 2 sooji uttapams — batter: sooji + curd + grated carrot / beetroot / onion (pick any)<br>
+        · ½ tsp oil brushed on tawa<br>
+        · Protein side — same choice as above: paneer / tofu / soya / ½ scoop whey<br><br>
+        <strong>Option C — Besan chilla <span class="bx ok">+ protein side</span></strong><br>
         · 2 besan chillas with veggies inside<br>
-        · 1 small bowl curd (optional)<br>
-        <div class="nt w">Wait 45–60 min after breakfast before having chai. Tannins block iron absorption — important for postpartum recovery.</div>
+        · Protein side — same choice as above<br>
+        <div class="nt ok">🍎 1 fruit today — best at breakfast or mid-morning. Apple, guava, pear, orange, papaya, or watermelon (1 bowl). 1 fruit per day total, not per meal.</div>
+        <div class="nt w">Wait 45–60 min after breakfast before chai or coffee. Tannins block iron absorption.</div>
       </div>
     </div>
 
@@ -409,23 +367,29 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
     <div class="card">
       <div class="ch"><div class="ct">Mid-morning <span class="bx i">only if hungry</span></div><div class="cm">~100 kcal · 10:30–11:30am</div></div>
       <div class="cb">
-        · 1 small banana or apple<br>
+        · 1 fruit here if not taken at breakfast<br>
         · OR 20–25g roasted chana<br>
         · OR 4–5 walnuts + 1 date
-        <div class="nt ok">Skip if not hungry. Only eat if there's actual hunger before lunch.</div>
+        <div class="nt ok">Skip if not hungry. Don't force it.</div>
       </div>
     </div>
 
     <!-- LUNCH -->
     <div class="card">
-      <div class="ch"><div class="ct">Lunch</div><div class="cm">~430 kcal · P 22–25g · 1:00–2:00pm</div></div>
+      <div class="ch"><div class="ct">Lunch</div><div class="cm">~430 kcal · P 22–26g · 1:00–2:00pm</div></div>
       <div class="cb">
         <strong>Start with salad — cucumber + tomato + lemon. Always first.</strong><br><br>
+        <strong>Option A — Roti + dal + sabzi</strong><br>
         · 2 wheat or multigrain rotis OR 150g cooked rice (max 2× per week)<br>
-        · <strong>Dal — rotate daily:</strong> masoor · rajma · chana · moong · toor<br>
-        · Sabzi — any seasonal vegetable<br>
-        · 80–100g soya chunks curry or palak tofu <span class="bx ok">3–4× per week</span><br>
-        <div class="nt ok">🍋 Squeeze lemon on dal every single day. Vitamin C doubles iron absorption from plant sources. One small habit, real postpartum difference.</div>
+        · 1 cup dal — masoor, rajma, chana, moong, toor (rotate daily)<br>
+        · 80–100g soya chunks or palak tofu 3–4× per week<br><br>
+        <strong>Option B — Quinoa bowl <span class="bx g">New</span></strong><br>
+        · 80g dry quinoa (boiled) — sauté lightly with jeera, pepper, sesame seeds<br>
+        · Mixed vegetables of choice — capsicum, carrot, peas, corn, onion<br>
+        · 80g paneer — lightly sautéed in the same pan, jeera + pepper + sesame seeds<br>
+        · ½ tsp oil total · squeeze lemon to finish<br>
+        <div class="nt ok">🍋 Lemon on dal or on the quinoa bowl — every single day. Vitamin C + iron absorption.</div>
+        <div class="nt i">Quinoa is a complete protein — higher protein per serving than rice or roti. A great swap on high-hunger days.</div>
       </div>
     </div>
 
@@ -435,7 +399,6 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
       <div class="cb">
         · 1 medium banana<br>
         · Black coffee (no sugar) — optional
-        <div class="nt i">Never train completely empty. This snack gives you the energy to actually do the workout — especially important with broken sleep.</div>
       </div>
     </div>
 
@@ -444,8 +407,8 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
       <div class="ch teal"><div class="ct">Post-workout</div><div class="cm">~160 kcal · Within 30–45 min of finishing</div></div>
       <div class="cb">
         · 1 scoop MuscleBlaze Biozyme Whey with water or milk (~24g protein)<br>
-        · 1 medium fruit — guava, orange, or apple <span class="bx ok">Vitamin C = iron boost</span>
-        <div class="nt ok">If no whey yet: 100g paneer or 1 cup soya milk + 1 fruit. This is the muscle recovery window — don't skip it.</div>
+        · 1 medium fruit — only if fruit not already had today
+        <div class="nt ok">If no whey yet: 100g paneer or 1 cup warm soya milk. Don't skip the post-workout window.</div>
       </div>
     </div>
 
@@ -454,121 +417,110 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
       <div class="ch acc"><div class="ct">Dinner <span class="bx d">Highest protein meal</span></div><div class="cm">~400 kcal · P 28–32g · 7:30–9:00pm</div></div>
       <div class="cb">
         <strong>Salad first — always.</strong><br><br>
-        <strong>Choose protein — rotate through the week:</strong><br>
+        <strong>Rotate protein through the week:</strong><br>
         · 150g paneer — palak paneer, bhurji, or dry sabzi <span class="bx ok">primary</span><br>
         · 80–100g soya chunks — curry or dry bhurji style<br>
-        · 100g tofu — stir-fried, bhurji, or in sabzi<br><br>
+        · 100g tofu — stir-fried or in sabzi<br><br>
         · 2 rotis<br>
         · 1 cup sabzi<br>
-        · ½ tsp ghee on roti (optional — good fat + absorption)
-        <div class="nt d">No rice at dinner. Rotis only. Better for digestion and overnight recovery.</div>
+        · ½ tsp ghee on roti (optional)
+        <div class="nt d">No rice at dinner. Rotis only.</div>
       </div>
     </div>
   </div>
 
   <!-- ── REST DAY ── -->
   <div class="diet-variant" id="diet-rest">
-    <div class="al i"><strong>Rest day total: ~1,500 kcal · P 90g · C 150g · F 50g.</strong> Slightly fewer carbs. Fats go a little higher to compensate and keep hunger in check.</div>
+    <div class="al i"><strong>Rest day total: ~1,500 kcal · P 90g · C 150g · F 50g.</strong> Slightly fewer carbs. Fats a little higher to compensate.</div>
 
-    <!-- BREAKFAST -->
     <div class="card">
       <div class="ch acc"><div class="ct">Breakfast</div><div class="cm">~380 kcal · 8:00–9:30am</div></div>
       <div class="cb">
-        <strong>Option A — Moong dal chilla</strong><br>
-        · 2 chillas with veggies + small bowl curd (optional)<br><br>
-        <strong>Option B — Paneer paratha (light)</strong><br>
+        <strong>Option A — Sooji uttapam + protein side <span class="bx g">New</span></strong><br>
+        · 2 sooji uttapams with grated carrot / beetroot / onion<br>
+        · Protein side: paneer bhurji · tofu scramble · soya · OR ½ scoop whey<br><br>
+        <strong>Option B — Moong dal chilla + protein side</strong><br>
+        · 2 chillas + protein side as above<br><br>
+        <strong>Option C — Paneer paratha</strong><br>
         · 1 paneer-stuffed paratha (80g paneer inside) · minimal ghee<br>
-        · Small bowl curd (optional)<br><br>
-        <strong>Option C — Besan chilla + curd</strong><br>
-        · 2 chillas + 1 small bowl curd
-        <div class="nt ok">No urgency to eat super early on rest days. A slightly later breakfast naturally narrows the eating window.</div>
+        · Small bowl curd (optional)
+        <div class="nt ok">🍎 1 fruit today — at breakfast, mid-morning, or as evening snack. Not more than 1 per day total.</div>
       </div>
     </div>
 
-    <!-- LUNCH -->
     <div class="card">
       <div class="ch"><div class="ct">Lunch</div><div class="cm">~430 kcal · 1:00–2:00pm</div></div>
       <div class="cb">
         <strong>Salad first.</strong><br><br>
-        · 2 rotis OR 150g cooked rice (one of the 2 allowed rice days)<br>
-        · 1 cup dal — rotate masoor, rajma, chana, moong<br>
-        · Sabzi<br>
-        · Soya or tofu 3–4× per week at lunch too
-        <div class="nt ok">🍋 Lemon on dal — even on rest days. Iron protocol doesn't take days off.</div>
+        <strong>Option A — Roti + dal + sabzi</strong><br>
+        · 2 rotis OR 150g cooked rice (one of 2 allowed rice days)<br>
+        · 1 cup dal + soya or tofu 3–4× per week<br><br>
+        <strong>Option B — Quinoa bowl <span class="bx g">New</span></strong><br>
+        · 80g dry quinoa boiled, sautéed with jeera + pepper + sesame seeds<br>
+        · Veggies of choice + 80g paneer lightly sautéed alongside<br>
+        · ½ tsp oil · lemon to finish
+        <div class="nt ok">🍋 Lemon on dal or quinoa bowl — every day without fail.</div>
       </div>
     </div>
 
-    <!-- EVENING SNACK -->
     <div class="card">
       <div class="ch"><div class="ct">Evening snack</div><div class="cm">~150 kcal · 4:30–5:30pm</div></div>
       <div class="cb">
         · 1 scoop whey protein with water or milk<br>
         · OR 30g roasted chana + 4–5 walnuts<br>
-        · OR small bowl curd with jeera and black salt (optional)
+        · OR small bowl curd with jeera and black salt (optional)<br>
+        · 1 fruit here if not already had today
       </div>
     </div>
 
-    <!-- DINNER -->
     <div class="card hi">
       <div class="ch acc"><div class="ct">Dinner <span class="bx d">High protein, lower carb</span></div><div class="cm">~420 kcal · 7:30–8:30pm</div></div>
       <div class="cb">
         <strong>Salad first.</strong><br><br>
-        · 150g paneer <span class="bx ok">primary</span><br>
-        · OR 80–100g soya chunks <span class="bx w">rotate</span><br>
-        · OR 100g tofu <span class="bx w">rotate</span><br>
+        · 150g paneer <span class="bx ok">primary</span> · OR 80–100g soya chunks · OR 100g tofu<br>
         · 1–2 rotis<br>
         · 1 large bowl sabzi
-        <div class="nt ok">Rest day dinner can be slightly smaller. One roti is fine if not very hungry.</div>
       </div>
     </div>
   </div>
 
   <div class="div"></div>
 
-  <!-- PROTEIN SOURCES TABLE -->
   <div class="slbl">Pure vegetarian protein sources</div>
-  <div class="stit">Know your numbers.<br>Mix and rotate daily.</div>
-
   <div class="card hi-teal">
     <div class="ch teal"><div class="ct">Top protein sources — approximate values</div></div>
     <div>
-      <div class="tr"><div class="trm">Paneer (100g)</div><div class="trv">~18–20g protein</div><div class="trd">Versatile — bhurji, sabzi, tikka-style. Best at dinner.</div></div>
-      <div class="tr"><div class="trm">Soya chunks dry (30g = ~90g cooked)</div><div class="trv">~15g protein</div><div class="trd">Very high protein per rupee. Soak 20 min, squeeze water out, cook in gravy or dry bhurji.</div></div>
-      <div class="tr"><div class="trm">Tofu (100g)</div><div class="trv">~8–10g protein</div><div class="trd">Lighter than paneer. Great stir-fried or in palak/tomato sabzi.</div></div>
-      <div class="tr"><div class="trm">Moong dal chilla (2 medium)</div><div class="trv">~12–14g protein</div><div class="trd">Best breakfast option. Soaked moong dal batter — high protein, low GI.</div></div>
-      <div class="tr"><div class="trm">Whey protein (1 scoop)</div><div class="trv">~24g protein</div><div class="trd">Fastest and easiest. 1 scoop covers 25–27% of daily target.</div></div>
-      <div class="tr"><div class="trm">Dal cooked (1 cup)</div><div class="trv">~8–10g protein</div><div class="trd">Rajma and chana give the most. Moong and masoor are lighter. Rotate daily.</div></div>
-      <div class="tr"><div class="trm">Curd (150g) <span class="bx w">optional</span></div><div class="trv">~6–8g protein</div><div class="trd">Also calcium + probiotics. Add jeera and black salt. Keep optional if she's not always in the mood.</div></div>
-      <div class="tr"><div class="trm">Roasted chana (30g)</div><div class="trv">~7g protein</div><div class="trd">Best snack. High fibre + iron + protein. Keep a small dabba always stocked.</div></div>
+      <div class="tr"><div class="trm">Paneer (100g)</div><div class="trv">~18–20g protein</div><div class="trd">Best at dinner. Bhurji, sabzi, sautéed — all good.</div></div>
+      <div class="tr"><div class="trm">Soya chunks dry (30g)</div><div class="trv">~15g protein</div><div class="trd">Highest protein per rupee. Soak 20 min, squeeze water out, cook in gravy or dry bhurji.</div></div>
+      <div class="tr"><div class="trm">Tofu (100g)</div><div class="trv">~8–10g protein</div><div class="trd">Lighter than paneer. Great stir-fried or in palak sabzi.</div></div>
+      <div class="tr"><div class="trm">Moong dal chilla (2 medium)</div><div class="trv">~12–14g protein</div><div class="trd">Best breakfast. High protein, low GI.</div></div>
+      <div class="tr"><div class="trm">Quinoa cooked (150g)</div><div class="trv">~6–8g protein</div><div class="trd">Complete protein — all 9 amino acids. Higher than rice or roti. Great lunch base.</div></div>
+      <div class="tr"><div class="trm">Whey protein (1 scoop)</div><div class="trv">~24g protein</div><div class="trd">Fastest and easiest. 1 scoop covers ~27% of daily target.</div></div>
+      <div class="tr"><div class="trm">Dal cooked (1 cup)</div><div class="trv">~8–10g protein</div><div class="trd">Rajma and chana give the most. Rotate daily.</div></div>
+      <div class="tr"><div class="trm">Curd (150g) <span class="bx w">optional</span></div><div class="trv">~6–8g protein</div><div class="trd">Calcium + probiotics. Keep optional.</div></div>
+      <div class="tr"><div class="trm">Roasted chana (30g)</div><div class="trv">~7g protein</div><div class="trd">Best snack. Iron + fibre + protein. Always keep stocked.</div></div>
     </div>
   </div>
 
   <div class="div"></div>
 
-  <!-- AVOID -->
   <div class="card">
     <div class="ch"><div class="ct" style="color:var(--accent)">Avoid completely</div></div>
-    <div class="cb">Fruit juices · Sugary chai · Biscuits, namkeen, chips · Maida bread · Sweets and mithai · Rice at dinner · Packaged "diet" snacks · Soft drinks · Maggi and instant noodles</div>
+    <div class="cb">Fruit juices · Sugary chai · Biscuits, namkeen, chips · Maida bread · Sweets and mithai · Rice at dinner · Packaged "diet" snacks · Soft drinks · Maggi</div>
   </div>
 
-  <div class="al w"><strong>Caffeine note:</strong> 2–3 cups/day is fine, but always wait 45–60 min after eating before chai or coffee. No sugary chai — it adds 80–100 hidden kcal per cup.</div>
-  <div class="al w"><strong>Cooking oil:</strong> Max 2–3 tsp across all meals per day. Use a brush or spray — not a pour. Invisible oil calories are the most common reason home-cooked fat loss diets stall.</div>
+  <div class="al w"><strong>Cooking oil:</strong> Max 2–3 tsp total across all meals. Use brush or spray — not a pour. Hidden oil is the most common reason home-cooked fat loss stalls.</div>
+  <div class="al w"><strong>Chai:</strong> Always wait 45–60 min after eating. No sugary chai — 80–100 hidden kcal per cup.</div>
 
   <div class="div"></div>
 
-  <!-- SNACKS -->
   <div class="slbl">If hunger hits between meals</div>
-  <div class="stit">Safe options —<br>quick and easy.</div>
-
-  <div class="snk"><div class="snkn">1. Roasted chana — 30g</div><div class="snkb">Best hunger-killer. Protein + fibre + iron. Low GI, very filling. Always keep a small dabba stocked.</div><div class="snkm">~110 kcal · P 7g · Iron-rich</div></div>
-  <div class="snk"><div class="snkn">2. Walnuts — 4–5 halves</div><div class="snkb">Omega-3, brain health, healthy fats. Eat slowly — calorie-dense. Don't exceed 5 halves as a snack.</div><div class="snkm">~90 kcal · Omega-3 · Hormone support</div></div>
-  <div class="snk"><div class="snkn">3. Makhana — 1 bowl (20–25g)</div><div class="snkb">Dry roast with black salt and jeera. Light, crunchy, very filling. Great when the mouth just wants something.</div><div class="snkm">~90 kcal · Low fat · Low GI</div></div>
-  <div class="snk"><div class="snkn">4. Cucumber — unlimited</div><div class="snkb">Slice with black salt and lemon. Zero guilt. Hydrating and filling. Best late-night or between-meal option.</div><div class="snkm">~15 kcal per cup · 97% water</div></div>
-  <div class="snk"><div class="snkn">5. Small bowl curd with jeera <span class="bx w">optional</span></div><div class="snkb">Protein + calcium + probiotics. Only if she's in the mood — not forced.</div><div class="snkm">~90 kcal · P 6–8g · Gut-friendly</div></div>
-  <div class="snk"><div class="snkn">6. Pumpkin or sunflower seeds — 1 small handful</div><div class="snkb">Very high in iron and zinc. Add a few drops of lemon for absorption. One of the best passive iron and omega sources.</div><div class="snkm">~100 kcal · Iron + Zinc + Omega-3</div></div>
-  <div class="snk"><div class="snkn">7. Watermelon — 1 bowl (200g)</div><div class="snkb">Hydrating, naturally sweet, low calorie. Ideal when sweet cravings hit. Keep to 1 bowl.</div><div class="snkm">~60 kcal · High water · Natural electrolytes</div></div>
-
-  <div class="al ok"><strong>Hunger tip:</strong> Drink 1 large glass of water first. Wait 10 minutes. If still hungry, eat from the list above. Cucumber is always free.</div>
+  <div class="snk"><div class="snkn">1. Roasted chana — 30g</div><div class="snkb">Best hunger-killer. Protein + fibre + iron. Keep a dabba always stocked.</div><div class="snkm">~110 kcal · P 7g · Iron-rich</div></div>
+  <div class="snk"><div class="snkn">2. Walnuts — 4–5 halves</div><div class="snkb">Omega-3, healthy fats, hormone support. Eat slowly — calorie-dense.</div><div class="snkm">~90 kcal · Omega-3</div></div>
+  <div class="snk"><div class="snkn">3. Makhana — 1 bowl (20–25g)</div><div class="snkb">Dry roast with black salt and jeera. Light, crunchy, filling.</div><div class="snkm">~90 kcal · Low GI</div></div>
+  <div class="snk"><div class="snkn">4. Cucumber — unlimited</div><div class="snkb">Slice with black salt and lemon. Zero guilt. Best late-night option.</div><div class="snkm">~15 kcal per cup</div></div>
+  <div class="snk"><div class="snkn">5. Pumpkin or sunflower seeds — 1 small handful</div><div class="snkb">High iron and zinc. Add lemon for absorption.</div><div class="snkm">~100 kcal · Iron + Zinc + Omega</div></div>
+  <div class="snk"><div class="snkn">6. Curd with jeera <span class="bx w">optional</span></div><div class="snkb">Protein + calcium + probiotics. Only if she's in the mood.</div><div class="snkm">~90 kcal · P 6–8g</div></div>
 
 </div>
 
@@ -576,13 +528,15 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 <div id="workout" class="sec-anchor"></div>
 <div class="ph">
   <div class="ph-eye">Training</div>
-  <div class="ph-title">Week 1 workouts.<br>Bodyweight only. 30–40 min.</div>
+  <div class="ph-title">Week 3 workouts.<br>Dumbbells in. Load up.</div>
 </div>
 <div class="cx">
 
-  <div class="week-badge">Week 1 — Bodyweight Foundation</div>
+  <div class="week-badge">Week 3 — Dumbbell Progression</div>
 
-  <div class="al p"><strong>🌸 Postpartum note:</strong> No loaded crunches, sit-ups, or direct ab work this week. Core work is deep stabilisation only — transverse abdominis and pelvic floor safe. This is intentional, not a limitation. Weights and core progression begin Week 3.</div>
+  <div class="al g"><strong>✓ Bodyweight foundation complete.</strong> Form is there. Now we add load. Use 2.5 kg to start — move to 5 kg when all reps feel controlled and easy. Never sacrifice form for heavier weight.</div>
+
+  <div class="al p"><strong>🌸 Postpartum note:</strong> Core work remains progressive and pressure-safe. No loaded crunches or sit-ups. Plank time increases this week. All dumbbell additions are upper and lower body — not core.</div>
 
   <div class="slbl">Weekly structure</div>
   <div class="week-strip">
@@ -594,97 +548,96 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
     <div class="wday rest"><div class="wd-name">Sat</div><div class="wd-icon">🚶</div><div class="wd-label">Rest</div></div>
     <div class="wday active-day"><div class="wd-name">Sun</div><div class="wd-icon">💪</div><div class="wd-label">Day B</div></div>
   </div>
-  <div class="nt i" style="margin-bottom:16px">Swap days based on availability — what's fixed is always 1 rest day between workout days. 7,000 steps daily target this week — build to 10,000 from Week 2.</div>
+  <div class="nt i" style="margin-bottom:16px">Swap days as needed — always keep 1 rest day between workouts. 10,000 steps daily target from Week 3 onwards.</div>
 
   <!-- DAY A -->
-  <div class="slbl">Day A — Full Body · Lower + Core Stabilisation</div>
+  <div class="slbl">Day A — Lower Body + Core · With Dumbbells</div>
 
   <div class="card">
-    <div class="ch dark"><div class="ct">Warm-up · 5 min · Do before every session</div></div>
+    <div class="ch dark"><div class="ct">Warm-up · 5 min · Every session</div></div>
     <div>
       <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">March in Place</div><div class="ex-sets">60 seconds — high knees, arms swinging</div></div></div>
-      <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">Hip Circles</div><div class="ex-sets">10 each direction — hands on hips, slow large circles</div></div></div>
-      <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">Arm Circles</div><div class="ex-sets">10 forward, 10 backward</div></div></div>
+      <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">Hip Circles</div><div class="ex-sets">10 each direction</div></div></div>
+      <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">Bodyweight Squats</div><div class="ex-sets">10 reps — slow, just to warm the joints</div></div></div>
       <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">Ankle Circles</div><div class="ex-sets">10 each foot, both directions</div></div></div>
-      <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">Cat-Cow Stretch</div><div class="ex-sets">8 slow reps — on all fours, alternate arch and round</div></div></div>
+      <div class="ex-row"><div class="ex-n">W</div><div><div class="ex-name">Cat-Cow Stretch</div><div class="ex-sets">8 slow reps</div></div></div>
     </div>
   </div>
 
   <div class="card">
-    <div class="ch dark"><div class="ct">Day A — Main Circuit · 2 Rounds</div><div class="cm">60 sec rest between exercises · 2 min rest between rounds</div></div>
+    <div class="ch dark"><div class="ct">Day A — Main · 3 Sets Each</div><div class="cm">60–90 sec rest between sets · 2 min between exercises</div></div>
     <div>
-      <div class="ex-row fire"><div class="ex-n">1</div><div><div class="ex-name">Bodyweight Squats</div><div class="ex-sets">3 × 15 reps · feet shoulder-width, toes slightly out · sit back, chest up</div></div></div>
-      <div class="ex-row"><div class="ex-n">2</div><div><div class="ex-name">Glute Bridges</div><div class="ex-sets">3 × 15 reps · on back, feet flat · push hips up, squeeze at top for 1 sec</div></div></div>
-      <div class="ex-row fire"><div class="ex-n">3</div><div><div class="ex-name">Reverse Lunges (alternating)</div><div class="ex-sets">3 × 10 each leg · step back, lower knee toward floor · keep front knee over ankle</div></div></div>
-      <div class="ex-row"><div class="ex-n">4</div><div><div class="ex-name">Wall Push-ups</div><div class="ex-sets">3 × 12–15 reps · hands on wall at chest height · chest to wall, push back</div></div></div>
-      <div class="ex-row"><div class="ex-n">5</div><div><div class="ex-name">Standing Side Leg Raises</div><div class="ex-sets">3 × 12 each side · hold wall for balance · slow and controlled</div></div></div>
-      <div class="ex-row"><div class="ex-n">6</div><div><div class="ex-name">Calf Raises</div><div class="ex-sets">3 × 20 reps · rise up slowly, lower slowly · near wall for balance</div></div></div>
+      <div class="ex-row fire"><div class="ex-n">1</div><div><div class="ex-name">Goblet Squat <span class="bx g">2.5–5 kg</span></div><div class="ex-sets">3 × 12 reps · hold dumbbell at chest · squat deep · chest up, knees over toes</div></div></div>
+      <div class="ex-row fire"><div class="ex-n">2</div><div><div class="ex-name">Romanian Deadlift (RDL) <span class="bx g">2.5–5 kg each hand</span></div><div class="ex-sets">3 × 10 reps · hold dumbbells in front · hinge at hips · feel the hamstring stretch · back flat throughout</div></div></div>
+      <div class="ex-row"><div class="ex-n">3</div><div><div class="ex-name">Dumbbell Reverse Lunges <span class="bx g">2.5 kg each hand</span></div><div class="ex-sets">3 × 10 each leg · dumbbells by sides · step back, lower knee toward floor</div></div></div>
+      <div class="ex-row"><div class="ex-n">4</div><div><div class="ex-name">Glute Bridges <span class="bx g">5 kg on hips</span></div><div class="ex-sets">3 × 15 reps · place dumbbell on hip crease · push up, hold 2 sec at top · control the lower</div></div></div>
+      <div class="ex-row"><div class="ex-n">5</div><div><div class="ex-name">Standing Side Leg Raises</div><div class="ex-sets">3 × 12 each side · bodyweight · hold wall · slow and controlled</div></div></div>
+      <div class="ex-row"><div class="ex-n">6</div><div><div class="ex-name">Calf Raises <span class="bx g">5 kg each hand</span></div><div class="ex-sets">3 × 20 reps · hold dumbbells by sides · rise slowly, lower slowly</div></div></div>
     </div>
   </div>
 
   <div class="card">
     <div class="ch teal"><div class="ct">Day A — Core Finisher <span class="bx ok">Postpartum Safe</span></div></div>
     <div>
-      <div class="ex-row core"><div class="ex-n">C1</div><div><div class="ex-name">Dead Bug</div><div class="ex-sets">3 × 8 each side · on back, arms up · lower opposite arm + leg · lower back stays flat on floor</div></div></div>
-      <div class="ex-row core"><div class="ex-n">C2</div><div><div class="ex-name">Bird Dog</div><div class="ex-sets">3 × 8 each side · on all fours · extend opposite arm + leg · hold 2 sec · slow</div></div></div>
-      <div class="ex-row core"><div class="ex-n">C3</div><div><div class="ex-name">Forearm Plank Hold</div><div class="ex-sets">3 × 20–30 sec · elbows under shoulders · hips level · breathe normally</div></div></div>
+      <div class="ex-row core"><div class="ex-n">C1</div><div><div class="ex-name">Dead Bug</div><div class="ex-sets">3 × 10 each side · on back, arms up · lower opposite arm + leg · lower back flat on floor</div></div></div>
+      <div class="ex-row core"><div class="ex-n">C2</div><div><div class="ex-name">Bird Dog</div><div class="ex-sets">3 × 10 each side · on all fours · extend opposite arm + leg · hold 2 sec</div></div></div>
+      <div class="ex-row core"><div class="ex-n">C3</div><div><div class="ex-name">Forearm Plank Hold</div><div class="ex-sets">3 × 30–40 sec · build toward 40 sec · elbows under shoulders · hips level</div></div></div>
     </div>
   </div>
 
   <div class="card">
-    <div class="ch dark"><div class="ct">Cool-down · 5 min · After every session</div></div>
+    <div class="ch dark"><div class="ct">Cool-down · 5 min</div></div>
     <div>
       <div class="ex-row"><div class="ex-n">S</div><div><div class="ex-name">Child's Pose</div><div class="ex-sets">45 seconds</div></div></div>
       <div class="ex-row"><div class="ex-n">S</div><div><div class="ex-name">Seated Hamstring Stretch</div><div class="ex-sets">30 sec each leg</div></div></div>
       <div class="ex-row"><div class="ex-n">S</div><div><div class="ex-name">Hip Flexor Stretch (lunge)</div><div class="ex-sets">30 sec each side</div></div></div>
-      <div class="ex-row"><div class="ex-n">S</div><div><div class="ex-name">Deep Breathing</div><div class="ex-sets">5 slow breaths · in through nose, out through mouth</div></div></div>
+      <div class="ex-row"><div class="ex-n">S</div><div><div class="ex-name">Deep Breathing</div><div class="ex-sets">5 slow breaths</div></div></div>
     </div>
   </div>
 
   <div class="div"></div>
 
   <!-- DAY B -->
-  <div class="slbl">Day B — Upper Body + Light Cardio</div>
+  <div class="slbl">Day B — Upper Body + Light Cardio · With Dumbbells</div>
 
   <div class="card">
-    <div class="ch dark"><div class="ct">Day B — Main Circuit · 2–3 Rounds</div><div class="cm">45–60 sec rest between exercises · 2 min rest between rounds</div></div>
+    <div class="ch dark"><div class="ct">Day B — Main · 3 Sets Each</div><div class="cm">60 sec rest between sets · 90 sec between exercises</div></div>
     <div>
-      <div class="ex-row fire"><div class="ex-n">1</div><div><div class="ex-name">Incline Push-ups <span class="bx w">on table or sofa</span></div><div class="ex-sets">3 × 10–12 reps · hands on elevated surface · lower chest to it · progress to floor over 2 weeks</div></div></div>
-      <div class="ex-row"><div class="ex-n">2</div><div><div class="ex-name">Tricep Dips <span class="bx w">on chair</span></div><div class="ex-sets">3 × 10 reps · hands on chair edge, feet flat · lower and press up</div></div></div>
-      <div class="ex-row fire"><div class="ex-n">3</div><div><div class="ex-name">Jumping Jacks <span class="bx i">or March in Place</span></div><div class="ex-sets">3 × 40 seconds · if knees okay do jumping jacks · else march with high knees and big arm swings</div></div></div>
-      <div class="ex-row"><div class="ex-n">4</div><div><div class="ex-name">Superman Hold</div><div class="ex-sets">3 × 10 reps · lie face down · lift arms + legs together · hold 2 sec each rep</div></div></div>
-      <div class="ex-row"><div class="ex-n">5</div><div><div class="ex-name">Standing Shoulder Press <span class="bx new">no weight</span></div><div class="ex-sets">3 × 15 reps · palms facing forward · press up overhead · controlled</div></div></div>
-      <div class="ex-row"><div class="ex-n">6</div><div><div class="ex-name">Step Touch (side to side)</div><div class="ex-sets">3 × 45 seconds · light cardio · arms swinging · stay light on feet</div></div></div>
+      <div class="ex-row fire"><div class="ex-n">1</div><div><div class="ex-name">Dumbbell Shoulder Press <span class="bx g">2.5 kg each hand</span></div><div class="ex-sets">3 × 12 reps · seated or standing · press overhead · controlled lower</div></div></div>
+      <div class="ex-row fire"><div class="ex-n">2</div><div><div class="ex-name">Dumbbell Bent-Over Row <span class="bx g">5 kg each hand</span></div><div class="ex-sets">3 × 10 reps · hinge forward 45° · pull dumbbell to hip · squeeze back · alternate arms</div></div></div>
+      <div class="ex-row"><div class="ex-n">3</div><div><div class="ex-name">Dumbbell Bicep Curl <span class="bx g">2.5 kg each hand</span></div><div class="ex-sets">3 × 12 reps · palms facing up · curl to shoulder · slow lower</div></div></div>
+      <div class="ex-row"><div class="ex-n">4</div><div><div class="ex-name">Tricep Kickback <span class="bx g">2.5 kg each hand</span></div><div class="ex-sets">3 × 12 reps · hinge forward · upper arm fixed · extend arm straight back · squeeze tricep</div></div></div>
+      <div class="ex-row"><div class="ex-n">5</div><div><div class="ex-name">Dumbbell Lateral Raises <span class="bx g">2.5 kg each hand</span></div><div class="ex-sets">3 × 12 reps · raise arms out to shoulder height · slight bend in elbow · slow lower</div></div></div>
+      <div class="ex-row"><div class="ex-n">6</div><div><div class="ex-name">Jumping Jacks or March in Place</div><div class="ex-sets">3 × 40 seconds · light cardio between sets · keep heart rate up</div></div></div>
     </div>
   </div>
 
   <div class="card">
     <div class="ch teal"><div class="ct">Day B — Core Finisher <span class="bx ok">Postpartum Safe</span></div></div>
     <div>
-      <div class="ex-row core"><div class="ex-n">C1</div><div><div class="ex-name">Pelvic Floor Contractions (Kegels)</div><div class="ex-sets">2 × 10 reps · squeeze and hold 5 sec · release fully · do these daily, not just on workout days</div></div></div>
-      <div class="ex-row core"><div class="ex-n">C2</div><div><div class="ex-name">Heel Slides</div><div class="ex-sets">3 × 10 each leg · on back, knee bent · slide heel out slowly · engage lower abs · back flat</div></div></div>
-      <div class="ex-row core"><div class="ex-n">C3</div><div><div class="ex-name">Glute Bridges</div><div class="ex-sets">3 × 15 reps · hold 2 sec at top · doubles as core and glute work</div></div></div>
+      <div class="ex-row core"><div class="ex-n">C1</div><div><div class="ex-name">Pelvic Floor Contractions (Kegels)</div><div class="ex-sets">2 × 10 reps · squeeze and hold 5 sec · release fully · do these daily</div></div></div>
+      <div class="ex-row core"><div class="ex-n">C2</div><div><div class="ex-name">Heel Slides</div><div class="ex-sets">3 × 12 each leg · on back · slide heel out slowly · engage lower abs · back flat</div></div></div>
+      <div class="ex-row core"><div class="ex-n">C3</div><div><div class="ex-name">Glute Bridges</div><div class="ex-sets">3 × 15 reps · hold 2 sec at top · no dumbbell on core finisher version</div></div></div>
     </div>
   </div>
 
-  <div class="nt ok" style="margin-bottom:16px"><strong>Intensity target this week:</strong> 5–6 out of 10. If breathing is very heavy, take 90 sec rest. Never push through dizziness or discomfort.</div>
+  <div class="nt ok" style="margin-bottom:16px"><strong>Progressive overload rule:</strong> When all reps feel easy and form is clean — move up to the next dumbbell. 2.5 kg → 5 kg → 7.5 kg. Never rush the jump.</div>
 
   <div class="div"></div>
 
   <div class="card">
-    <div class="ch teal"><div class="ct">7,000 Steps Daily — Week 1 Target <span class="bx ok">Build to 10k from Week 2</span></div></div>
-    <div class="cb">Currently at less than 2,000 steps. A 15–20 min walk after lunch or dinner gets halfway there. Push the stroller, walk to the market — all of it counts. Track on any free step counter app.
-    </div>
+    <div class="ch teal"><div class="ct">10,000 Steps Daily — Week 3 Target <span class="bx ok">Up from 7,000</span></div></div>
+    <div class="cb">Post-meal walks count. Stroller walks count. Market trips count. Track on any free step counter app. Weekly average matters more than individual days.</div>
   </div>
 
   <div class="div"></div>
 
-  <div class="slbl">Week-by-week progression</div>
+  <div class="slbl">Progress milestones</div>
   <div class="card">
-    <div class="ch info"><div class="ct">What changes from Week 3 onwards</div></div>
+    <div class="ch info"><div class="ct">Where you are and where you're going</div></div>
     <div>
-      <div class="tr"><div class="trm">Week 1–2</div><div class="trv">Bodyweight only · Form + Habit</div><div class="trd">Movement patterns, workout habit, baseline fitness. No dumbbells yet.</div></div>
-      <div class="tr"><div class="trm">Week 3–4</div><div class="trv">Introduce dumbbells · Add load</div><div class="trd">2.5–5 kg dumbbell integration. Goblet squats, shoulder press, RDLs with light weight.</div></div>
+      <div class="tr"><div class="trm">Week 1–2</div><div class="trv">Bodyweight foundation <span class="achieved-badge">✓ Achieved</span></div><div class="trd">Movement patterns, workout habit, and first 1 kg down. Well done.</div></div>
+      <div class="tr"><div class="trm">Week 3–4</div><div class="trv">Introduce dumbbells · Add load</div><div class="trd">2.5–5 kg dumbbell integration. Goblet squats, rows, shoulder press, RDLs. Happening now.</div></div>
       <div class="tr"><div class="trm">Week 5–6</div><div class="trv">Increase intensity</div><div class="trd">Heavier loads, more reps, shorter rest. Core work expands — still postpartum-appropriate.</div></div>
       <div class="tr"><div class="trm">Week 7–12</div><div class="trv">Full programme · 7.5 kg in rotation</div><div class="trd">Full compound movements, proper split, higher volume. Most visible change happens here.</div></div>
     </div>
@@ -696,25 +649,11 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 <div id="notes" class="sec-anchor"></div>
 <div class="ph">
   <div class="ph-eye">Coach Notes</div>
-  <div class="ph-title">Check-in format<br>and tracking.</div>
+  <div class="ph-title">Internal reference.<br>Week 3 flags.</div>
 </div>
 <div class="cx">
 
   <div class="al d"><strong>🔒 Coach reference only — not shared with client.</strong></div>
-
-  <div class="slbl">Check-in format · Every 3 days</div>
-  <div class="card hi-teal">
-    <div class="ch teal"><div class="ct">WhatsApp Check-in Questions</div></div>
-    <div class="cb">
-      1. Weight this morning (fasted, after toilet)?<br>
-      2. Workouts done since last check-in? (yes/no per day)<br>
-      3. How did sleep feel overall?<br>
-      4. Any meals missed or major deviations?<br>
-      5. Energy levels — better, same, or worse?<br>
-      6. Any pain, soreness, or discomfort during workouts?<br><br>
-      <strong>Note:</strong> New mum + high stress. Keep tone warm and encouraging always. No guilt if she missed a session — focus on wins first, then redirect.
-    </div>
-  </div>
 
   <div class="slbl">Starting measurements</div>
   <div class="stats three">
@@ -729,26 +668,14 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
     <div class="st"><div class="stl">R Thigh</div><div class="stv">63</div><div class="stu">cm</div></div>
   </div>
 
-  <div class="slbl">Coach flags · Week 1</div>
+  <div class="slbl">Coach flags · Week 3</div>
   <div class="card">
     <div class="ch amber"><div class="ct">Watch points this week</div></div>
     <div class="cb">
-      · <strong>Sleep:</strong> Under 5 hrs. Cortisol high. If no weight change Week 1 — this plus water retention from new exercise. Manage expectations proactively.<br><br>
-      · <strong>Protein:</strong> Pure veg is hard to hit 90g without whey. Confirm she's bought or ordered protein powder in Week 1 check-in. If not, push paneer + soya at every meal.<br><br>
-      · <strong>B12:</strong> Pure vegetarian — consider flagging a B12 supplement (Neurobion or similar) after first check-in. Low B12 causes fatigue and mood issues — will affect consistency.<br><br>
-      · <strong>DOMS:</strong> Soreness after Day A likely. Remind her it's normal, drink more water, keep moving gently.<br><br>
-      · <strong>Photos:</strong> Remind to take front, side, back photos at end of Week 2 for comparison.
-    </div>
-  </div>
-
-  <div class="slbl">Milestone expectations</div>
-  <div class="card">
-    <div class="ch"><div class="ct">Realistic timeline</div></div>
-    <div>
-      <div class="tr"><div class="trm">Week 1–2</div><div class="trd">Scale may not move much. Body adjusting — water weight fluctuates. Focus on habits, not numbers.</div></div>
-      <div class="tr"><div class="trm">Week 3–4</div><div class="trd">1–1.5 kg drop likely. Clothes start feeling slightly looser. Energy improving.</div></div>
-      <div class="tr"><div class="trm">Month 2</div><div class="trd">2–3 kg total down. Visible shape change. Stamina noticeably better.</div></div>
-      <div class="tr"><div class="trm">Month 3</div><div class="trd">5–6 kg down from start. Measurements change more than scale. Strength visible.</div></div>
+      · <strong>Dumbbell form:</strong> RDLs and bent-over rows are new movements — ask her to send a form video in the first session. Back rounding on RDL is the most common beginner error.<br><br>
+      · <strong>DOMS:</strong> Delayed onset soreness will be higher this week from new loaded movements. Normal — remind her to hydrate and keep moving.<br><br>
+      · <strong>Protein:</strong> Confirm whey is in routine. With quinoa bowl now added, lunch protein is more solid — check she's rotating soya and paneer at dinner too.<br><br>
+      · <strong>Measurements:</strong> Good time to take updated measurements at end of Week 4 to compare against start.
     </div>
   </div>
 
@@ -756,9 +683,9 @@ body{font-family:var(--sans);color:var(--ink);font-size:15px;line-height:1.7;pad
 
 <div class="foot">
   <div class="footn">Hema Yadav</div>
-  Postpartum Fat Loss · Week 1 · Bodyweight Foundation · Pure Vegetarian<br>
-  June 2026 · Review at end of Week 2 · Dumbbells from Week 3<br>
-  Female · 29 yrs · 81 kg · 160 cm · Home workouts<br><br>
+  Postpartum Fat Loss · Week 3 · Dumbbell Progression · Pure Vegetarian<br>
+  June 2026 · 81 kg → 80 kg · Review end of Week 4<br>
+  Female · 29 yrs · 80 kg · 160 cm · Home workouts<br><br>
   <span style="font-size:11px;color:rgba(255,255,255,0.18)">This plan is for fitness purposes only. Postpartum-safe modifications applied throughout. Consult a physician if any discomfort arises.</span>
 </div>
 
